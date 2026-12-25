@@ -1,52 +1,63 @@
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<title>Projects</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rohan Chitnis’s class projects and side projects in computer vision, computational photography, and more.">
+  <title>Projects · Rohan Chitnis</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="site.css">
 </head>
-
 <body>
-
-<font size="+2">
-<a href="index.html">Home</a>
-<b>|</b> <a href="resume.pdf" target="_blank">Resume</a>
-<b>|</b> <a href="publications.html">Publications</a>
-<b>|</b> <a href="projects.html">Projects</a>
-<b>|</b> <a href="teaching.html">Teaching</a>
-<b>|</b> <a href="contact.html">Contact</a>
-</font>
-
-<hr>
-
-<h2>Interesting Class Projects</h2>
-<b><a href="https://github.com/alancyao/dynamic-viewing" target="_blank">Dynamic Viewing</a> (1st place)</b><br>
-For CSUA Hackathon Spring 2015, we built our final project for CS280, Computer Vision. We developed an algorithm to quickly track a user's face position, rotation, and distance using pyramid SSD template matching. Based on the tracking, we dynamically alter the center of projection of the monitor screen to offer a more realistic viewing experience.<br>
-<a href="https://www.youtube.com/watch?v=KeKCjQJdgLg" target="_blank">Demo Video</a><br><br>
-
-<b>CS194-26</b><br>
-<a href="cs194-26/rohan_chitnis_proj1/index.html" target="_blank">Project 1</a>: <i>Colorizing the Prokudin-Gorskii Photo Collection</i><br>
-<a href="cs194-26/rohan_chitnis_proj2/index.html" target="_blank">Project 2</a>: <i>Building a Pinhole Camera</i><br>
-<a href="cs194-26/rohan_chitnis_proj3/index.html" target="_blank">Project 3</a>: <i>Fun with Frequencies!</i><br>
-<a href="cs194-26/rohan_chitnis_proj4/index.html" target="_blank">Project 4</a>: <i>Seam Carving</i><br>
-<a href="cs194-26/rohan_chitnis_proj5/index.html" target="_blank">Project 5</a>: <i>Face Morphing</i><br>
-<a href="cs194-26/rohan_chitnis_proj6/index.html" target="_blank">Project 6</a>: <i>Lightfield Camera</i><br>
-<a href="cs194-26/rohan_chitnis_proj7a/index.html" target="_blank">Project 7a</a>: <i>Image Warping and Mosaicing</i><br>
-<a href="cs194-26/rohan_chitnis_proj7b/index.html" target="_blank">Project 7b</a>: <i>Feature Matching for Autostitching</i><br>
-Webpages showing all my work for CS194-26, Computational Photography and Image Manipulation. This was one of my favorite classes in Berkeley; the projects were simply amazing and opened my eyes to the power of algorithmic image processing.<br>
-
-<h2>Interesting Side Projects</h2>
-<b><a href="https://github.com/ronuchit/ChessDetectorMoveFinder" target="_blank">ChessDetectorMoveFinder</a> (1st place)</b><br>
-For CSUA Hackathon Fall 2015, we built a system that takes as input a running video stream of your real-life chess game through an Asus PrimeSense. It passes the board state after each turn to Stockfish, which then speaks out the optimal move for that turn.<br><br>
-
-<b><a href="https://github.com/ronuchit/Hands-on-HTML" target="_blank">Hands-on HTML</a></b><br>
-For Big Hack Spring 2014, we wrote a program that accepts as input a picture (drawn on paper) and turns it into an HTML webpage. The service renders images, recognizes text, and preserves locations of webpage components. Then, hand gestures can be used to dynamically shift, scale, and rotate the elements of the webpage.<br><br>
-
-<b><a href="https://github.com/ronuchit/spaceface" target="_blank">Spaceface</a></b><br>
-For Caltech's Hacktech Spring 2014, we created an online multiplayer 3D space shooter game controlled with facial motions: head-turning to navigate and blinking to shoot!<br><br>
-
-<b><a href="https://github.com/ronuchit/CrosswordDetectorSolver" target="_blank">CrosswordDetectorSolver</a> (1st place)</b><br>
-For CSUA Hackathon Fall 2013, we built a system that takes as input a picture of a crossword puzzle and its clues, and outputs the complete solved puzzle.<br><br>
-
-<b><a href="https://github.com/ronuchit/AccelerometerMaze" target="_blank">Accelerometer Maze</a></b><br>
-For H@B Bearhack Fall 2013, we wrote an Android phone accelerometer-based maze navigation game, played on the computer.
-
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Rohan Chitnis</a>
+      <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+      <a href="resume.pdf" type="application/pdf">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <h1 class="sr-only">Projects</h1>
+    <section class="section" id="class" aria-labelledby="class-title">
+      <header class="section-head"><h2 id="class-title">Class projects</h2></header>
+      <ul class="entry-list">
+        <li class="entry"><h3><a href="https://github.com/alancyao/dynamic-viewing">Dynamic Viewing</a> (1st place)</h3><p>For CSUA Hackathon Spring 2015, we built our final project for CS280, Computer Vision. We developed an algorithm to quickly track a user's face position, rotation, and distance using pyramid SSD template matching. Based on the tracking, we dynamically alter the center of projection of the monitor screen to offer a more realistic viewing experience.</p>
+          <p class="entry-link"><a href="https://www.youtube.com/watch?v=KeKCjQJdgLg">Demo Video</a></p></li>
+        <li class="entry"><h3>CS194-26: Computational Photography and Image Manipulation</h3>
+          <p>Project reports from CS194-26. This was one of my favorite classes at Berkeley; the projects were simply amazing and opened my eyes to the power of algorithmic image processing.</p>
+          <ul class="course-projects">
+            <li><a href="cs194-26/rohan_chitnis_proj1/index.html">Project 1</a><small>Colorizing the Prokudin-Gorskii Photo Collection</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj2/index.html">Project 2</a><small>Building a Pinhole Camera</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj3/index.html">Project 3</a><small>Fun with Frequencies!</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj4/index.html">Project 4</a><small>Seam Carving</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj5/index.html">Project 5</a><small>Face Morphing</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj6/index.html">Project 6</a><small>Lightfield Camera</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj7a/index.html">Project 7a</a><small>Image Warping and Mosaicing</small></li>
+            <li><a href="cs194-26/rohan_chitnis_proj7b/index.html">Project 7b</a><small>Feature Matching for Autostitching</small></li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section class="section" id="side" aria-labelledby="side-title">
+      <header class="section-head"><h2 id="side-title">Side projects</h2></header>
+      <ul class="entry-list">
+        <li class="entry"><h3><a href="https://github.com/ronuchit/ChessDetectorMoveFinder">ChessDetectorMoveFinder</a> (1st place)</h3><p>For CSUA Hackathon Fall 2015, we built a system that takes as input a running video stream of your real-life chess game through an Asus PrimeSense. It passes the board state after each turn to Stockfish, which then speaks out the optimal move for that turn.</p></li>
+        <li class="entry"><h3><a href="https://github.com/ronuchit/Hands-on-HTML">Hands-on HTML</a></h3><p>For Big Hack Spring 2014, we wrote a program that accepts as input a picture (drawn on paper) and turns it into an HTML webpage. The service renders images, recognizes text, and preserves locations of webpage components. Then, hand gestures can be used to dynamically shift, scale, and rotate the elements of the webpage.</p></li>
+        <li class="entry"><h3><a href="https://github.com/ronuchit/spaceface">Spaceface</a></h3><p>For Caltech's Hacktech Spring 2014, we created an online multiplayer 3D space shooter game controlled with facial motions: head-turning to navigate and blinking to shoot!</p></li>
+        <li class="entry"><h3><a href="https://github.com/ronuchit/CrosswordDetectorSolver">CrosswordDetectorSolver</a> (1st place)</h3><p>For CSUA Hackathon Fall 2013, we built a system that takes as input a picture of a crossword puzzle and its clues, and outputs the complete solved puzzle.</p></li>
+        <li class="entry"><h3><a href="https://github.com/ronuchit/AccelerometerMaze">Accelerometer Maze</a></h3><p>For H@B Bearhack Fall 2013, we wrote an Android phone accelerometer-based maze navigation game, played on the computer.</p></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>Rohan Chitnis</span><a href="resume.pdf">Résumé (PDF)</a></div>
+  </footer>
 </body>
 </html>
